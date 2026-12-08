@@ -1,3 +1,5 @@
+<img src=".github/brand/header.png" alt="Acc. No. 008 · Token Audit: Finds which Claude Code subagents waste tokens and why. One offline Python script." width="100%">
+
 # Claude Code token audit
 
 Finds out which of your Claude Code subagents waste tokens, and why. It reads the local session logs and checks every agent for tool definitions it carries in every request but never calls, screenshots that stay in context, files read whole again and again, preloaded skills and short runs that cost more to start than they do. Then it writes ranked proposals with a measured savings estimate.
@@ -91,3 +93,7 @@ CI runs them on Linux and Windows with Python 3.10 and 3.13.
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+---
+
+<sub>Acc. No. 008 in <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
