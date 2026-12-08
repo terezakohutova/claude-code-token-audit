@@ -1,4 +1,4 @@
-<img src=".github/brand/header.png" alt="Acc. No. 008 · Token Audit: Finds which Claude Code subagents waste tokens and why. One offline Python script." width="100%">
+<img src=".github/brand/header.png" alt="Token Audit: Finds which Claude Code subagents waste tokens and why. One offline Python script." width="100%">
 
 # Claude Code token audit
 
@@ -96,4 +96,4 @@ MIT, see [LICENSE](LICENSE).
 
 ---
 
-<sub>Acc. No. 008 in <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
+<sub>Part of <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
