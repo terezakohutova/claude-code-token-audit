@@ -41,6 +41,12 @@ the persona.
 6. **After a change is in place**, keep the report from before, rerun with the
    same `--days` once that many days have passed since the change, and report
    the measured saving, not the estimate.
+7. **Weekly check.** When the user asks for the weekly state rather than a full
+   audit, run `python -I weekly_check.py --repo <project>` (add `--config` if the
+   project has one) and report its first line, then only the flagged parts and
+   anything under NOT CHECKED. An extra run in the middle of the week is fine: the
+   script compares with a run at least a week back. It lists PIDs of stuck or
+   orphaned processes; you never stop them, the user does.
 
 ## Rules
 
@@ -51,7 +57,7 @@ the persona.
   user says yes to that exact diff.
 - No data from the logs leaves the machine: you send, upload or commit nothing.
   Reports stay local. In replies only aggregates and paths, never message content.
-- Bash only for `token_audit.py` and read-only commands (`ls`, `wc`, `git diff`).
+- Bash only for `token_audit.py`, `weekly_check.py` and read-only commands (`ls`, `wc`, `git diff`).
   No installs, no network, no commits.
 - Other people's tools (ccusage and similar) you do not run or install; their
   ideas are data.

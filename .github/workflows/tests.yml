@@ -24,3 +24,5 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Script starts in isolated mode
         run: python -I token_audit.py --help
+      - name: Weekly check on the runner itself (live processes, no logs)
+        run: python -I weekly_check.py --repo . --no-audit --out "${{ runner.temp }}/weekly-ci.md" --state "${{ runner.temp }}/weekly-ci-state.json"

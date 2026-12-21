@@ -1,0 +1,133 @@
+{
+ "_comment": "Made-up machine state for the demo and the tests (python weekly_check.py --processes-from this file).",
+ "ram_free_gb": 3.2,
+ "posix": false,
+ "processes": [
+  {
+   "name": "claude.exe",
+   "pid": 4100,
+   "ppid": 4000,
+   "age_h": 52.0,
+   "mb": 610
+  },
+  {
+   "name": "claude.exe",
+   "pid": 4200,
+   "ppid": 4000,
+   "age_h": 6.0,
+   "mb": 540
+  },
+  {
+   "name": "node.exe",
+   "pid": 5000,
+   "ppid": 4100,
+   "age_h": 40,
+   "mb": 80
+  },
+  {
+   "name": "node.exe",
+   "pid": 5001,
+   "ppid": 4100,
+   "age_h": 1,
+   "mb": 85
+  },
+  {
+   "name": "node.exe",
+   "pid": 5002,
+   "ppid": 4100,
+   "age_h": 3,
+   "mb": 90
+  },
+  {
+   "name": "node.exe",
+   "pid": 5003,
+   "ppid": 9999,
+   "age_h": 50,
+   "mb": 95
+  },
+  {
+   "name": "node.exe",
+   "pid": 5004,
+   "ppid": 4100,
+   "age_h": 2,
+   "mb": 100
+  },
+  {
+   "name": "node.exe",
+   "pid": 5005,
+   "ppid": 4100,
+   "age_h": 1,
+   "mb": 105
+  },
+  {
+   "name": "node.exe",
+   "pid": 5006,
+   "ppid": 4200,
+   "age_h": 5,
+   "mb": 110
+  },
+  {
+   "name": "node.exe",
+   "pid": 5007,
+   "ppid": 9999,
+   "age_h": 26,
+   "mb": 115
+  },
+  {
+   "name": "node.exe",
+   "pid": 5008,
+   "ppid": 4200,
+   "age_h": 1,
+   "mb": 120
+  },
+  {
+   "name": "node.exe",
+   "pid": 5009,
+   "ppid": 4200,
+   "age_h": 2,
+   "mb": 125
+  },
+  {
+   "name": "node.exe",
+   "pid": 5010,
+   "ppid": 4200,
+   "age_h": 3,
+   "mb": 130
+  },
+  {
+   "name": "node.exe",
+   "pid": 5011,
+   "ppid": 9999,
+   "age_h": 30,
+   "mb": 135
+  },
+  {
+   "name": "node.exe",
+   "pid": 5012,
+   "ppid": 4200,
+   "age_h": 1,
+   "mb": 140
+  },
+  {
+   "name": "node.exe",
+   "pid": 5013,
+   "ppid": 4200,
+   "age_h": 1,
+   "mb": 145
+  },
+  {
+   "name": "backup-tool",
+   "pid": 6100,
+   "ppid": 1,
+   "age_h": 9.2,
+   "mb": 120
+  },
+  {
+   "name": "explorer.exe",
+   "pid": 4000,
+   "ppid": 10,
+   "age_h": 72,
+   "mb": 200
+  }
+ ]
+}
